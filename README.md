@@ -37,7 +37,6 @@ FUTURE_ML_01/
 Time-series analysis, forecasting, business interpretation.
 
 ## Results
-## Results
 Two models were trained and compared on a time-based train/test split:
 
 | Model | MAE | RMSE |
